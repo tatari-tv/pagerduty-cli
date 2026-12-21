@@ -9,7 +9,7 @@ tasks:
   lint:
     help: "Run whitespace and convention linting"
     bash: |
-      whitespace -r
+      whitespace -r --check
       echo ""
       echo "=== Deny _variable binding pattern ==="
       # Drop-guard exception: bindings whose only purpose is Drop side-effects
